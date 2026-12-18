@@ -1,8 +1,26 @@
-# GK75 RGB Studio
+# CONTROLADOR RGB PARA TECLADOS SKYLOONG GK75 DE TEMU
 
 App nativa de Windows para controlar la iluminación RGB del teclado **Skyloong GK75 Q2 (ANSI)** por USB, hablando directamente el protocolo **VIA raw-HID** (`0xFF60/0x61`, canal `rgb_matrix`). Sin navegador, sin servidor local, sin dependencias externas.
 
 ![Vista Luces](capturas/luces-oscuro.png)
+
+## Capturas
+
+| Luces (tema oscuro) | Luces (tema claro) |
+|---|---|
+| ![Luces oscuro](capturas/luces-oscuro.png) | ![Luces claro](capturas/luces-claro.png) |
+
+| Efectos | Escenas |
+|---|---|
+| ![Efectos](capturas/efectos.png) | ![Escenas](capturas/escenas.png) |
+
+| Info | Efectos (Ciclo total) |
+|---|---|
+| ![Info](capturas/info.png) | ![Efectos ciclo total](capturas/efectos-ciclo-total.png) |
+
+| Brillo al 50% | Color naranja · velocidad 25% |
+|---|---|
+| ![Brillo 50%](capturas/luces-brillo-50.png) | ![Color naranja](capturas/luces-naranja.png) |
 
 ## Características
 
@@ -12,10 +30,6 @@ App nativa de Windows para controlar la iluminación RGB del teclado **Skyloong 
 - **Guardado automático** en la EEPROM del teclado, 0,9 s después del último cambio.
 - **Conexión automática**: lee el estado actual del teclado al abrir y reintenta cada 2,4 s si no lo encuentra.
 - **Vista previa animada** del layout 75% ANSI con el color, el brillo y la velocidad reales.
-
-| Efectos | Tema claro |
-|---|---|
-| ![Efectos](capturas/efectos.png) | ![Tema claro](capturas/luces-claro.png) |
 
 ## Uso
 
